@@ -1,0 +1,1 @@
+The connector specifications provided herein are for footprint drawing purposes only (footprints are compatible across vendors). This does not imply that the components used by ALIENTEK are from these brands. The actual component brands adopted on the development board shall prevail.

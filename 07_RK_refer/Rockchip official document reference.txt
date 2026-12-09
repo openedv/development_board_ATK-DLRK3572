@@ -1,0 +1,24 @@
+Rockchip official document reference
+
+This section of the document is provided by Rockchip officially and is not authored by ALIENTEK. The documents are stored in the SDK.
+
+Rockchip releases dedicated development documents for each functional module. Users may read the corresponding development guides according to practical development requirements.
+
+Document Path Description:
+**Linux 6.12 SDK: Located under directory <SDK>/docs/**
+
+<SDK>/docs$ tree -L 1
+├── cn
+├── en
+├── LICENSE
+├── Patches
+├── readme_cn.md
+├── readme_en.md
+└── sbom
+
+
+**Android 16 SDK: Located under directory <SDK>/RKDocs/**
+
+<SDK>/RKDocs$ tree -L 1
+├── android
+└── common
